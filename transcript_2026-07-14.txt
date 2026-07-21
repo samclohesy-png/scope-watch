@@ -1,0 +1,46 @@
+Project Atlas — Weekly Client Sync
+Date: 14 July 2026
+Attendees: Client PM (Ruth), Client IT Lead (Dev), Delivery Lead (Sam), Tech Lead (Priya)
+
+Ruth: Thanks for joining, let's get through this quickly, I've got another call after.
+
+Sam: No problem. Quick status — build's tracking well, dashboard and order history
+are both in dev testing now. Password reset flow is done.
+
+Ruth: Great. On the support ticket piece, can you confirm that's syncing both ways
+with Zendesk, not just one-directional?
+
+Priya: Yep, bidirectional sync is in scope and working in our test environment.
+
+Ruth: Perfect. Oh — one thing. Dev, didn't we say the enterprise accounts team
+wanted SSO on this at some point?
+
+Dev: Yeah, they raised it a few weeks back. Ideally they'd log in the same way
+as they do for our internal tools, via Azure AD. Would be good to just fold that
+in given you're already building the login screen.
+
+Sam: That wasn't in the original scope — happy to look at it, but that'd be new
+requirement, we'd need to scope the SSO integration properly rather than just
+bolt it on.
+
+Dev: Sure, understood, just flagging it's wanted. Enterprise team will probably
+chase this directly at some point.
+
+Ruth: Noted, let's take that offline. Separately — UAT. Our test team lead is now
+telling me she's got two people out on leave in that window. Realistically we
+might need to push UAT back by a couple of weeks on our side.
+
+Sam: Okay — worth flagging that our current SoW treats that UAT window as fixed
+and resourced, so a client-side delay there would usually trigger a change
+conversation, just so it's not a surprise later.
+
+Ruth: Fair, let's discuss separately, I don't want to hold up today's call on it.
+
+Ruth: Last thing — non-functional. Are we still English only for v1? Someone
+on our side asked about French for the Canada rollout.
+
+Priya: That's out of scope per the BRD, English only for v1.
+
+Ruth: Okay, fine for now, just checking. Right, I need to jump, thanks all.
+
+Sam: Thanks everyone, notes to follow.

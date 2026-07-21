@@ -1,0 +1,14 @@
+#project-atlas-delivery
+
+🤖 Scope Watch — 14 Jul 2026 sync
+2 items worth a look, 1 for the record.
+
+🔴 SSO raised by client IT lead for enterprise accounts — BRD explicitly excludes this.
+   No Change Order referenced. Worth checking before it becomes an assumed inclusion.
+
+🟠 UAT window may slip ~2 weeks (client-side resourcing). BRD treats this window as
+   fixed and chargeable if the delay is client-caused. Not yet logged as a change.
+
+🟡 French/multi-language asked about, correctly held as out of scope. No action, FYI only.
+
+Hey — this is worth investigating. Full breakdown attached.
